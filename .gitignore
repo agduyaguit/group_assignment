@@ -1,0 +1,34 @@
+# OS files
+.DS_Store
+
+# Dependency directories
+**/node_modules/
+
+# Dataset
+dataset/
+
+# Model artifacts
+*.h5
+*.keras
+*.tflite
+smiling_detection_saved_model/
+
+# Scaffold app
+IAmSmilingScaffold/
+
+# Detection models folder
+detection-models/
+
+# Python cache
+**/__pycache__/
+**/*.pyc
+
+# Jupyter checkpoints
+**/.ipynb_checkpoints/
+
+# Build/cache directories
+**/build/
+**/dist/
+
+# Logs
+**/*.log
